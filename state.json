@@ -27,7 +27,21 @@
     "8875579",
     "8875580",
     "8875581",
-    "8875582"
+    "8875582",
+    "9428971",
+    "9428972",
+    "9428973",
+    "9428974",
+    "9428975",
+    "9428976",
+    "9428977",
+    "9428978",
+    "9821087",
+    "9821088",
+    "9821148",
+    "9821149",
+    "9821239",
+    "9821240"
   ],
   "seen": {
     "7103149": {
@@ -137,6 +151,62 @@
     "8875582": {
       "start": "2026-12-26T14:00:00",
       "title": "OP Store Tournament Event"
+    },
+    "9428971": {
+      "start": "2027-01-08T18:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428972": {
+      "start": "2027-01-15T18:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428973": {
+      "start": "2027-01-22T18:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428974": {
+      "start": "2027-01-02T14:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428975": {
+      "start": "2027-01-09T14:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428976": {
+      "start": "2027-01-16T14:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428977": {
+      "start": "2027-01-23T14:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9428978": {
+      "start": "2027-01-30T14:00:00",
+      "title": "OP Store Tournament Event"
+    },
+    "9821087": {
+      "start": "2027-01-24T15:00:00",
+      "title": "ONE PIECE CARD GAME Sealed Battle"
+    },
+    "9821088": {
+      "start": "2027-03-14T15:00:00",
+      "title": "ONE PIECE CARD GAME Sealed Battle"
+    },
+    "9821148": {
+      "start": "2027-01-10T15:00:00",
+      "title": "Kid's Cup"
+    },
+    "9821149": {
+      "start": "2027-02-07T15:00:00",
+      "title": "Kid's Cup"
+    },
+    "9821239": {
+      "start": "2027-01-17T15:00:00",
+      "title": "ONE PIECE CARD GAME 2on2 Battle \"New Rules\""
+    },
+    "9821240": {
+      "start": "2027-03-07T15:00:00",
+      "title": "ONE PIECE CARD GAME 2on2 Battle \"New Rules\""
     }
   }
 }
