@@ -3,7 +3,6 @@
   "reg_notified": [
     "7103149",
     "7103188",
-    "7103189",
     "7395356",
     "7395357",
     "7395358",
@@ -65,10 +64,6 @@
     },
     "7103188": {
       "start": "2026-11-21T15:00:00",
-      "title": "[FR] ONE PIECE CARD GAME OP-18 Evénement de sortie"
-    },
-    "7103189": {
-      "start": "2026-11-20T15:00:00",
       "title": "[FR] ONE PIECE CARD GAME OP-18 Evénement de sortie"
     },
     "7395356": {
