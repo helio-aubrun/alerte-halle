@@ -1,7 +1,6 @@
 {
   "heartbeat": "2026-W52",
   "reg_notified": [
-    "7103149",
     "7395356",
     "7395357",
     "7395358",
@@ -57,10 +56,6 @@
     "9821240"
   ],
   "seen": {
-    "7103149": {
-      "start": "2026-11-22T15:00:00",
-      "title": "ONE PIECE CARD GAME OP-18 Release Event"
-    },
     "7395356": {
       "start": "2026-12-18T14:00:00",
       "title": "ST-37 & ST-38 Release Event (Anglais)"
